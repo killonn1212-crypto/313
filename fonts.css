@@ -1,0 +1,52 @@
+:root {
+  font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC",
+    "Noto Sans CJK SC", "Source Han Sans SC", Arial, sans-serif;
+  font-synthesis: none;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.form-grid select {
+  width: 100%;
+  border: 1px solid #bdc7d8;
+  border-radius: 6px;
+  padding: 10px 11px;
+  color: #18243e;
+  background: #fff;
+  font: inherit;
+}
+
+.admin-header h1,
+.panel-heading h2,
+.editor-modal h2 {
+  letter-spacing: 0;
+  font-family: inherit;
+  font-weight: 700;
+}
+
+th,
+.form-grid label span {
+  letter-spacing: 0;
+}
+
+.actions button,
+.admin-tabs button,
+.panel-heading button {
+  line-height: 1.35;
+}

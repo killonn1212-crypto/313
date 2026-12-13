@@ -1,0 +1,8 @@
+{
+  "name": "account-services-admin",
+  "private": true,
+  "scripts": { "dev": "next dev -p 3001", "build": "next build", "start": "next start -p 3001" },
+  "packageManager": "pnpm@12.3.4",
+  "dependencies": { "next": "16.4.6", "react": "^19", "react-dom": "^19" },
+  "devDependencies": { "typescript": "5.7.3", "@types/node": "^24", "@types/react": "^19", "@types/react-dom": "^19" }
+}
